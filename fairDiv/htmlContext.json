@@ -8,7 +8,7 @@
 "suffixHTML": "",
 "config": {
     "texRefsUrl": "https://sharmaeklavya2.github.io/fd-impls/texRefs.json",
-    "texRefsUrlIntegrity": "sha384-bFKjkwW9ly1HvX81hAwiXeUC61X7C5HXqQaa4XvyFKPTNEkjo/7crMwGk87cw3FE",
+    "texRefsUrlIntegrity": "sha384-kXOUH+aqDe6H9i/bcWDK2C0OIbg73FR6kcLVQ3jXh4ij57/DlrPnZeGh9K1ZS2mE",
     "paperUrl": "https://sharmaeklavya2.github.io/fd-impls/paper.pdf",
     "showPageNumber": true
 }
